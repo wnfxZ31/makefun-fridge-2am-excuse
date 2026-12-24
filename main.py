@@ -4,6 +4,7 @@ Gates: UTF-8 text, 1-100 characters, one line, under 15 words."""
 import os
 from pathlib import Path
 
+MAX_WORDS_EXCLUSIVE = 15  # gate is strictly under 15 words, not at most 15
 LINE = "I sent three low-snack alerts. You muted me like a group chat."
 
 
